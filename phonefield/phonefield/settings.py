@@ -37,7 +37,10 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'core'
 ]
+PHONESTRINGFIELD_DEFAULT_REGION = "IR"
+
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
